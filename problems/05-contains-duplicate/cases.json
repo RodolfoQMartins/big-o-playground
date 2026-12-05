@@ -1,0 +1,27 @@
+[
+  {
+    "numbers": [1, 2, 1],
+    "target": 0,
+    "expected": true
+  },
+  {
+    "numbers": [],
+    "target": 0,
+    "expected": false
+  },
+  {
+    "numbers": [1],
+    "target": 0,
+    "expected": false
+  },
+  {
+    "numbers": [-1, -1],
+    "target": 0,
+    "expected": true
+  },
+  {
+    "numbers": [1, 2, 3],
+    "target": 0,
+    "expected": false
+  }
+]

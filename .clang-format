@@ -1,0 +1,6 @@
+BasedOnStyle: LLVM
+IndentWidth: 2
+ColumnLimit: 90
+NamespaceIndentation: All
+AlignAfterOpenBracket: DontAlign
+ContinuationIndentWidth: 4

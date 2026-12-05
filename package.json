@@ -1,0 +1,29 @@
+{
+  "name": "big-o-playground",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Learn algorithmic complexity through equivalent TypeScript and C++ implementations.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0 || >=26.0.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "fixtures": "python3 scripts/generate_cpp_fixtures.py",
+    "fixtures:check": "python3 scripts/generate_cpp_fixtures.py --check"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.19.4",
+    "eslint": "10.16.0",
+    "prettier": "3.10.2",
+    "typescript": "6.0.2",
+    "typescript-eslint": "8.74.0",
+    "vitest": "5.1.2"
+  }
+}
